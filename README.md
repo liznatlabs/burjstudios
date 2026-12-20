@@ -12,6 +12,14 @@ npm run build    # static site in ./out, deployable to any host
 npm start        # preview the built site
 ```
 
+## Deploy on Vercel
+
+The repo is ready to import as it is: no environment variables or extra settings are needed.
+
+1. In Vercel choose **Add New → Project** and import this GitHub repository.
+2. Leave the detected preset (**Next.js**), build command (`next build`) and output settings unchanged, then press **Deploy**.
+3. After adding a custom domain, set `NEXT_PUBLIC_SITE_URL` (for example `https://www.example.com`) so link previews on WhatsApp and social apps point at it.
+
 ## Where things live
 
 | Path | What it holds |

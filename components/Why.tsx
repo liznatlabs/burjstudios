@@ -9,6 +9,7 @@ export default function Why({ n = '04' }: { n?: string }) {
         We don&rsquo;t just create content. We create <em>experiences</em>, build brands and tell stories that make an
         impact.
       </blockquote>
+      <p className="swipe-hint" aria-hidden="true">Swipe →</p>
       <ul className="whys">
         {reasons.map((reason, i) => (
           <li className="reel-card reveal" key={reason.text}>
