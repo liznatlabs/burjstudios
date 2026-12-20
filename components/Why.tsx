@@ -11,9 +11,10 @@ export default function Why({ n = '04' }: { n?: string }) {
       </blockquote>
       <ul className="whys">
         {reasons.map((reason, i) => (
-          <li className="reveal" key={reason}>
+          <li className="reel-card reveal" key={reason.text}>
+            <img src={reason.image} alt="" loading="lazy" style={{ objectPosition: reason.position }} />
             <i>{String(i + 1).padStart(2, '0')}</i>
-            {reason}
+            <span>{reason.text}</span>
           </li>
         ))}
       </ul>

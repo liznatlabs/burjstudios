@@ -32,14 +32,14 @@ export const process = [
 ];
 
 export const reasons = [
-  'Complete end-to-end creative solutions',
-  'Professional production team',
-  'Creative & strategic approach',
-  'Cinematic visual storytelling',
-  'Modern production technology',
-  'Digital-first marketing strategies',
-  'Dedicated project management',
-  'Customised business solutions',
+  { text: 'Complete end-to-end creative solutions', image: '/assets/fmt-reels.jpg', position: '50% 40%' },
+  { text: 'Professional production team', image: '/assets/fmt-corporate.jpg', position: '30% 30%' },
+  { text: 'Creative & strategic approach', image: '/assets/svc-03.jpg', position: '45% 50%' },
+  { text: 'Cinematic visual storytelling', image: '/assets/dream.jpg', position: '42% 30%' },
+  { text: 'Modern production technology', image: '/assets/fmt-commercials.jpg', position: '40% 45%' },
+  { text: 'Digital-first marketing strategies', image: '/assets/svc-02.jpg', position: '55% 50%' },
+  { text: 'Dedicated project management', image: '/assets/svc-01.jpg', position: '40% 50%' },
+  { text: 'Customised business solutions', image: '/assets/fmt-lyrical.jpg', position: '50% 55%' },
 ];
 
 export const formats = [

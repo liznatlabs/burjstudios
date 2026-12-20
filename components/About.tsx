@@ -57,7 +57,8 @@ export default function About({ teaser = false, first = false }: { teaser?: bool
 
       {!teaser && (
         <div className="vm">
-          <article className="vm__card reveal">
+          <article className="vm__card reel-card reveal">
+            <img src="/assets/phoenix.jpg" alt="" loading="lazy" />
             <h3>Vision</h3>
             <p>
               To be among the leading names in the nation&rsquo;s ad film production: a creative powerhouse that turns
@@ -71,7 +72,8 @@ export default function About({ teaser = false, first = false }: { teaser?: bool
               loading="lazy"
             />
           </figure>
-          <article className="vm__card reveal">
+          <article className="vm__card reel-card reveal">
+            <img src="/assets/fmt-reels.jpg" alt="" loading="lazy" style={{ objectPosition: '50% 40%' }} />
             <h3>Mission</h3>
             <p>
               To deliver innovative, high-quality video and media through storytelling, technology and passion, and to
