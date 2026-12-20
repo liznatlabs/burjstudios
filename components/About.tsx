@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Partner from './Partner';
 import Slate from './Slate';
 
 /** `teaser` is the short version used on the home page. */
@@ -82,6 +83,7 @@ export default function About({ teaser = false, first = false }: { teaser?: bool
           </article>
         </div>
       )}
+      {!teaser && <Partner />}
     </section>
   );
 }

@@ -21,11 +21,13 @@ export default function Footer() {
         <Link href="/contact">Contact</Link>
       </nav>
       <p>
-        &copy; {new Date().getFullYear()} {site.name}, Bangalore. Website &amp; development by{' '}
-        <a className="foot__credit" href={site.developer.url} target="_blank" rel="noopener">
-          {site.developer.name}
-        </a>
-        .
+        &copy; {new Date().getFullYear()} {site.name}, Bangalore.
+        <span className="foot__partner">
+          In partnership with{' '}
+          <a className="foot__credit" href={site.developer.url} target="_blank" rel="noopener">
+            {site.developer.name}
+          </a>
+        </span>
       </p>
     </footer>
   );
